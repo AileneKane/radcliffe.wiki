@@ -2,7 +2,7 @@
 
 https://pecan.gitbooks.io/pecan-documentation/content/developers_guide/Using-Git.html
 
-
+------------------------
 
 When writing .csv files from R, adding the following command will help track changes in Git: eol="\r\n"
 
