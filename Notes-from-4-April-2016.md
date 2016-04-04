@@ -8,11 +8,22 @@
 
 ### Hypothesis: Background climate 
 See 1-3 above from 'Experiments do not manipulate appropriate climate variables or modify relationships'
+See 3 below under 'Non-linear responses at higher temperatures'
+(1) Bin observational data into cold, warm and hot springs and see if sensitivities calculated from cold-warm versus cold-hot yield the same magnitude of sensitivities (try before and after 1980 to see if climate change impacts the answer)
+(2) Compare climate space of experiments versus range climates
+(3) Distance from home range climate versus climate of that year and/or experimental condition (look at both means and variance) --> predict very small sensitivities when hotter than range, increasing sensitivities from hottest climate of the range to coolest climate of range (sensitivity highest at the cold edge of range) and then ... well ... they should die. *Be sure to use HIGH-QUALITY distribution data...
 
-### Non-linear hypotheses 
+
+### Non-linear responses at higher temperatures 
 (1) Look for non-linearities across temperature treatments in experiments
 (2) Look at DOY ~ temp in observational data and see if extreme years fall on or off main regression line
 (3) Look at plot level climate data across time and space (so one point per plot per year on the X axis) and see if sensitivity decreases at higher temperature
+(4) 
+
+### Related to non-linear hypothesis: Moisture limitation
+(1) See if sensitivities are consistent across different levels of moisture
+
+### Related to non-linear hypothesis: Chilling
 
 ### Hypothesis: Temporal autocorrelation 
 Legacy effects that drive greater sensitivities over time
