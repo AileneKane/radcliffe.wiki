@@ -1,4 +1,5 @@
-### # Hypothesis: Experiments do not manipulate appropriate climate variables (or they push systems into new climate space where you see more climate variables that matter)
+### Hypothesis: Experiments do not manipulate appropriate climate variables 
+(or they push systems into new climate space where you see more climate variables that matter)
 (1) Best fit models of phenological events with observational data (look at impacts of extreme events, variability, variance). Think about interactions!
 (2) Do experimental treatments alter climate variables from best-fit models
 (3) Look at soil moisture vs temperature -- how do they vary between experiments and observations?
