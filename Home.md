@@ -20,13 +20,12 @@
 6) Short duration of the experimental studies vs. observational studies
 -Anne Marie 
 
-7)Speed of treatment onset
-- Miriam
-8) Consistency of treatment?
-- Miriam
-9)Effects of experimental warming on temperature profile 
+7) Legacy effects (speed of treatment onset, consistency of treatment)
+-Miriam
 
-10) Differential effects of experimental warming on night (versus day) temperatures
+8) Effects of experimental warming on temperature profile 
+
+9) Differential effects of experimental warming on night (versus day) temperatures
 
  
 
