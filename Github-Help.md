@@ -13,7 +13,7 @@ Once you have the git repo (aka folder) established ... here's what you do:
 
 1. get into the radcliffe folder (in Terminal)
 
-2. **git pull **
+2. **git pull**
 
 3. do whatever you want (expect renaming or moving tracked files!)
 
