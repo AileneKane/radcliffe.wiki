@@ -1,4 +1,21 @@
 ## Things people have repeatedly said we should look at
+* Mapping climate space (compare between species, experiments, temps)
+* * Daily Tmin (air, soil) -- think extremes, seasonality, means
+* * Daily Tmax (air, soil) -- think extremes, seasonality, means
+* * Soil moisture or precip (including snow)
+* * Freeze/thaw cycles in soils
+* * Daylength
+
+##  Need to  think more about:
+* GDD - try a couple ways
+* Chilling units - try a couple ways
+
+* Look at extremes
+* Models of how climate predicts phenological events
+* Bin observational data into cold, warm and hot springs 
+* Get range climate
+* Look at autocorrelation in phenological events and climate; and look at autocorrelation in model of DOY ~ climate
+* Look at sensitivities versus duration of experiment
 
 
 ### Hypothesis: Experiments do not manipulate appropriate climate variables or modify relationships
@@ -44,8 +61,8 @@ Legacy effects that drive greater sensitivities over time
 (3) Larger sensitivities more recently with observational data (see also 3) -- be careful to use periods where climate has not 
 (4) Narrow observational data to equally cold to hot years and see if sensitivities calculated like this have varied over the decades (they should be higher recently)
 
-### 
-
+### Hypothesis: Herbivory drives lower sensitivities in experiments
+(1) As winter herbivory increases temperature sensitivity declines (note: applies only thus to year-round herbivores) 
 
 
 Pick top 7 variables, assign habitat type and see how impacts the variables that end up in the model. 
@@ -55,3 +72,5 @@ Things to do better:
 - don't think so much about isolating one climate variable but about 
 - don't use treatment levels, use actual climate data 
 - if chilling matters find better ways to manipulate and isolate chilling manipulation
+- add true shams
+- get PAR
