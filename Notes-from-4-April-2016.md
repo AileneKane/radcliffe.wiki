@@ -1,3 +1,6 @@
+## Things people have repeatedly said we should look at
+
+
 ### Hypothesis: Experiments do not manipulate appropriate climate variables or modify relationships
 (or they push systems into new climate space where you see more climate variables that matter)
 (1) Best fit models of phenological events with observational data (look at impacts of extreme events, variability, variance). Think about interactions!
@@ -18,12 +21,21 @@ See 3 below under 'Non-linear responses at higher temperatures'
 (1) Look for non-linearities across temperature treatments in experiments
 (2) Look at DOY ~ temp in observational data and see if extreme years fall on or off main regression line
 (3) Look at plot level climate data across time and space (so one point per plot per year on the X axis) and see if sensitivity decreases at higher temperature
-(4) 
 
-### Related to non-linear hypothesis: Moisture limitation
-(1) See if sensitivities are consistent across different levels of moisture
 
-### Related to non-linear hypothesis: Chilling
+### Related to non-linear hypothesis and background climate: Moisture limitation 
+(1) See if sensitivities are consistent across different levels of moisture in experiments
+(2) See if this also shows up in observations (somehow)
+
+
+### Related to non-linear hypothesis and background climate: Chilling
+(1) See (4) in 'Background climate'
+(2) Compare chilling units in experiments and observations 
+(3) Calculate chilling units and forcing units in experiments and observations and see if sensitivities line up better between the two now (yay!)
+(4) See also 4-5 from 'Experiments do not manipulate appropriate climate variables or modify relationships
+(5) Look at seasonality of temperature and compare Tmin and Tmax between experiments and observations
+
+
 
 ### Hypothesis: Temporal autocorrelation 
 Legacy effects that drive greater sensitivities over time
@@ -42,3 +54,4 @@ Things to do better:
 - run experiments longer so you can look at more climate space
 - don't think so much about isolating one climate variable but about 
 - don't use treatment levels, use actual climate data 
+- if chilling matters find better ways to manipulate and isolate chilling manipulation
