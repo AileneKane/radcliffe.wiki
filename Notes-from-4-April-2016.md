@@ -99,7 +99,7 @@ Legacy effects that drive greater sensitivities over time
 
 Pick top 7 variables, assign habitat type and see how impacts the variables that end up in the model. 
 
-Things to do better:
+## Things to do better:
 - run experiments longer so you can look at more climate space
 
 - don't think so much about isolating one climate variable but about 
