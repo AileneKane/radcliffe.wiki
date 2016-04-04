@@ -10,6 +10,7 @@
 * GDD - try a couple ways
 * Chilling units - try a couple ways
 
+## Also ....
 * Look at extremes
 * Models of how climate predicts phenological events
 * Bin observational data into cold, warm and hot springs 
