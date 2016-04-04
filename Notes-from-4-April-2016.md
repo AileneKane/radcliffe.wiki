@@ -1,10 +1,21 @@
 ## Things people have repeatedly said we should look at
 * Mapping climate space (compare between species, experiments, temps)
-* * Daily Tmin (air, soil) -- think extremes, seasonality, means
-* * Daily Tmax (air, soil) -- think extremes, seasonality, means
-* * Soil moisture or precip (including snow)
-* * Freeze/thaw cycles in soils
-* * Daylength
+* Daily Tmin (air, soil) -- think extremes, seasonality, means
+* Daily Tmax (air, soil) -- think extremes, seasonality, means
+* Soil moisture or precip (including snow)
+* Daylength?
+
+# Mapping climate space: Aaron, Christy, Ben, Jeff, Anne Marie
+We would like to look at -- **across sites and obs/experiments**
+* Comparisons of day and night-time temperatures (Tmin) 
+* Freeze/thaw cycles in soils
+* Temp x soil moisture
+* Precip x soil moisture
+* GDD accumulation over the year
+* Look at early years in experiments and observations...
+* Some sort of convex hull
+
+# Chilling and GDD: Isabelle, Ailene, Yann, Lizzie, Miriam
 
 ##  Need to  think more about:
 * GDD - try a couple ways
