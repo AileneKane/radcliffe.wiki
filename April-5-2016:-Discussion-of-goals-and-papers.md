@@ -26,18 +26,18 @@ Why do experiments and observational findings disagree: THREE ideas
 * Interactions between factors and troubles in isolating factors
 
 (3) Nonstationarity: Duration of experiment, lags: Aaron, (Miriam), Christy, Anne Marie*, Ben, (Ailene)
-- What we need: GDDcrit for each species, each site, plot- someone needs to calculate this this for observations and experiments. We should all use the same values.(This will be our measure of temperature sensitivity; as GDD goes up, temperature sensitivity goes down.)
--For the first pass, we should focus on the Gothic site- best apples to apples comparison.
--Main question: does temperature sensitivity change over duration of warming?
--Hypothesis1 (experimental):Temp sens. increases with the duration of experimental warming (see figure).
--Hypothesis2 (observational):The number of years you need to see a smooth relationship between time and Ts is longer than the duration of contemporary warming experiments.
--Predictions- see figures
-Other notes: 
--Use nonparametric statistical tests for moving window method
--We are limited to the longer-term studies to address these questions: Gothic, maybe BACE (if we can get herbaceous flowering data from Jeff)
--Ideas about lag effects and duration effects are very related.
+*What we need: GDDcrit for each species, each site, plot- someone needs to calculate this this for observations and experiments. We should all use the same values.(This will be our measure of temperature sensitivity; as GDD goes up, temperature sensitivity goes down.)
+*For the first pass, we should focus on the Gothic site- best apples to apples comparison.
+*Main question: does temperature sensitivity change over duration of warming?
+*Hypothesis1 (experimental):Temp sens. increases with the duration of experimental warming (see figure).
+*Hypothesis2 (observational):The number of years you need to see a smooth relationship between time and Ts is longer than the duration of contemporary warming experiments.
+*Predictions- see figures
+*Other notes: 
+*Use nonparametric statistical tests for moving window method
+*We are limited to the longer-term studies to address these questions: Gothic, maybe BACE (if we can get herbaceous flowering data from Jeff)
+*Ideas about lag effects and duration effects are very related.
 * Lag effects (see notes from yesterday: lagged climate versus lagged phenology) 
-We did not address:
+*We did not address:
 * Extreme years in observations: GDDs, nonlinearities, seasonalities (Harvard, UWM, Gothic, Konza)
 * 'Extreme years' in experiments (and just GDD across experiments)
 * Intraspecific variation 
