@@ -1,19 +1,47 @@
-## Concept paper on what the last generation of experiments could tell us about how to do the next generation
+## Concept paper on what the last generation of experiments could tell us about how to do the next generation (everyone is an author)
 * See below on regression designs (and interactions with other factors?) 
 * See below on interactions between factors
 * See below about background temperature 
-* Timing of warming treatment applied (e.g., summer application impacts fall events more) 
-* Getting more out of experiments through using temperature data
-* Duration
+
+### How climate varies in experiments
+* Following on that, try to get projections for a couple sites across a few variables: thinking both about means and variability
+* Following on that, how much and how has climate changed in observational data where your experiment is
+* But remember that we don't necessarily need all experiments to replicate current or future trends, some test thresholds etc.
+* Do analyses with shams
+* (Dew)
+* Analyses of categorical warming versus spring warming values, versus minT versus maxT
+
+### Things everyone should report about their experiments
+* Timing of warming treatment applied (e.g., summer application impacts fall events more): exact date it started and how it ran throughout seasons/years
+* Day/night variation (across seasons)
+* Try to collect climate data at least 2X day, ideally hourly
+* Report source populations (in situ, if planted then where collected, germinated where etc.) 
+* Manipulations of plots
+* Shams (yes, no?)
+
+### Easy things everyone should try to do with/in experiments
+* Measure before and after experiments
+* Have shams (effects of perching birds, snowfall etc., intercepted light) and ambient controls, compare them before not having them!
+
+### Say somewhere:
+* Community standards for climate and phenology (Chuine et al. 2017): How to measure both (climate models forecast air temperature ...)
+* Should mention: Monitoring of temperature that is more useful _across_ designs and that is closest to what plants experience
+
+### Other
 * Useful designs that are not crazy expensive
 * Useful in design vs. useful in data collection
-* Monitoring of temperature that is more useful _across_ designs and that is closest to what plants experience
-* Other phenological measures (budset?) 
-* Measure conditions before experiment
+* Regression designs for nonlinearity
+
+### Phenology-specific
+* Try to get data on early stages -- which are more informed by climate drivers
+* Be sure to pick best phenological stage for what you are interested in, be expansive -- budset etc.
+* What temperatures to measure for phenology (bud temperature, air etc.) 
+* Phenology as sentinel of how well we manipulate and measure climate in experiments
+* Phenology can be observed across scales
 * Impacts of different methods on different physiologies (for different species) and how some things may impact chilling versus avoiding frost but not max temp
 * Know your system -- have data on what drives phenology over time and space (hopefully first) 
 
-Why do experiments and observational findings disagree: THREE ideas
+# Why do experiments and observational findings disagree: THREE ideas
 * Comparing GDD and Chill Days (CD) between observations and experiments
 * Something broad enough that doesn't include the reason for the discrepancy
 
