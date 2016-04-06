@@ -47,15 +47,21 @@
 
 (1) Background climate: Yann*, Isabelle, Lizzie, Christy
 * Background temperature, including at least a discussion (or maybe analyses) of species ranges and why they matter
+* To do: Adding climate from species ranges and using gap filled experimental climate
+*
 
-(2) Interactions & isolating factors: Jeff, Christy, (Lizzie), Ailene* (1) , Miriam
+(2) Interactions & isolating factors: Jeff, Christy, Lizzie, Ailene* (1) , Miriam
 * Differences in soil moisture between experimental treatments (and maybe observations)
 * GDD and CD across moisture bins/treatments
 * Interactions between factors and troubles in isolating factors
+* comparing soil, air, surface temperatures and estimates of GDDs- are they comparable? use bace, force to compare
 
-(3) Nonstationarity: Duration of experiment, lags: Aaron, (Miriam), Christy, Anne Marie*, Ben, (Ailene)
+
+(3) Nonstationarity: Duration of experiment, lags: Aaron, Anne Marie*, Ben, (Ailene)
 * What we need: GDDcrit for each species, each site, plot- someone needs to calculate this this for observations and experiments. We should all use the same values.(This will be our measure of temperature sensitivity; as GDD goes up, temperature sensitivity goes down.)
-
+* Anne Marie & Aaron are focusing on RMBL obs vs experimental data
+* Use simulated data to ask how much data we would need to see lag effects in phenology data
+(Rpackages for simulating climate data using weather station data)
 For the first pass, we should focus on the Gothic site- best apples to apples comparison.
 * Main question: does temperature sensitivity change over duration of warming?
 * Hypothesis1 (experimental):Temp sens. increases with the duration of experimental warming (see figure).
@@ -71,3 +77,13 @@ Other notes:
 * Extreme years in observations: GDDs, nonlinearities, seasonalities (Harvard, UWM, Gothic, Konza)
 * 'Extreme years' in experiments (and just GDD across experiments)
 * Intraspecific variation 
+
+(4) How does warming experiments actually affect microclimate?
+* daily/seasonal min and max across treatments
+* variability, covariance across treatments
+
+(5) Extreme years: Ben, Anne Maria, Aaron
+* Synchronicity in climate and phenology in extreme years in observational studies
+* Focusing on gothic, harvard, konza, UWM
+* try to add in experimental data? 
+
