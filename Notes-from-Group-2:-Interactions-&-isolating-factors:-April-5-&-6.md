@@ -15,6 +15,8 @@ To do (after we leave):
 * Gather local climate station data- contact authors to ask (Ailene will ask Sherry, Duke), Jeff will upload Jasper data from climate station, he may also have better data for soil moisture
 * Compile gap-filled climate data- Christy
 * In supplement, compare local climate station data withe BEST data to get a sense of if they are comparable- Ailene
+* Analyze soil moisture differences across Treatments: Miriam
+* Analyze GDDcrit differences across treatments (including comparing same spp across sites): Ailene
 
 ##Possible analyses to do:
 * Plot time series of seasonal differences in soil moisture, soil temp, air temp .
