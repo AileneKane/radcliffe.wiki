@@ -1,4 +1,4 @@
-###Question: Do warming and soil moisutre interact to affect phenology?
+###Question: Do warming and soil moisture interact to affect phenology?
 To do (here):
 1) Compare soil moisture by temperature treatment- start with Christy's code 
 lmer(soil moisture~temptreatment + (1|site))
