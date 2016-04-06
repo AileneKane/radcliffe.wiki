@@ -1,7 +1,7 @@
 # How climate change and warming experiments push species from their climatic ranges
 # And does it explain differences in sensitivities in observational and experimental phenology studies
 
-## By Yann*, Isabelle*, Ben, Christy, Lizzie
+## By _Yann, & Isabelle_, Ben, Christy, Lizzie
 
 ## Calculate climate distance from observational site and experimental site (with treatments)
 
