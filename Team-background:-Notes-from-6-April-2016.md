@@ -42,12 +42,10 @@
 
 ### Needs
 * Functional type per species (herb, shrub, conifer, evergreen, deciduous, tree, grass)
-* Do we have experimental precip data?
-* (Christy) Climate data (minAT, maxAT, MAP) matched to spatial gridcell (see above)
+* Experimental precip data (we believe we can get this)
 * Air temps for each experiment 
 * Check temp from local weather station how similar it is to air temp reported from controls experimental temperature
-* (Christy) Get delta T of best-measured warming method (e.g., soil, leaf etc.) and add to air temperature of local site or local BEST data 
-* (EMW) Check how many experiment have air temps for the overlapping species list
-* (EMW) Check what we lose by going to 1981 
-* (Ben) Get PRISM daily data (1981) for each observational and experimental site
+* (EMW - done) Check how many experiment have air temps for the overlapping species list
+* (EMW - done) Check what we lose by going to 1981 
+* (Christy) Get PRISM daily data (1981) for each observational and experimental site (as well as the ranges)
 * (EMW) Range of phenology per spp
