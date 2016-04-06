@@ -62,7 +62,13 @@
 * What we need: GDDcrit for each species, each site, plot- someone needs to calculate this this for observations and experiments. We should all use the same values.(This will be our measure of temperature sensitivity; as GDD goes up, temperature sensitivity goes down.)
 * Anne Marie & Aaron are focusing on RMBL obs vs experimental data
 * Use simulated data to ask how much data we would need to see lag effects in phenology data
-(Rpackages for simulating climate data using weather station data)
+
+Some useful Rpackages for simulating climate data using weather station data (manuals, docs, etc. in \Simulations and null models:
+* RMAWGEN 
+* RClimMAWGEN
+* See code snippets at https://github.com/ecor/RMAWGENCodeCorner
+* FedData to easily access US fed data
+
 For the first pass, we should focus on the Gothic site- best apples to apples comparison.
 * Main question: does temperature sensitivity change over duration of warming?
 * Hypothesis1 (experimental):Temp sens. increases with the duration of experimental warming (see figure).
