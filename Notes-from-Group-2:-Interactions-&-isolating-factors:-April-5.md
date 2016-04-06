@@ -15,6 +15,7 @@ To do (after):
 2) Put canopy temperatures from BACE
 3) Gather local climate station data- contact authors to ask (Ailene will ask Sherry, Duke), Jeff will upload Jasper data from climate station, he may also have better data for soil moisture
 4) Use gap-filled data 
+5) In supplement, compare local climate station data withe BEST data to get a sense of if they are comparable
 
 ##Possible analyses to do:
 1) Plot time series of seasonal differences in soil moisture, soil temp, air temp .
