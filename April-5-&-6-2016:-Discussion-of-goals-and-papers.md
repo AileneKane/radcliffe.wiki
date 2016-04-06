@@ -78,11 +78,14 @@ Other notes:
 * 'Extreme years' in experiments (and just GDD across experiments)
 * Intraspecific variation 
 
-(4) How does warming experiments actually affect microclimate?
+(4) Synthesis paper: How does warming experiments actually affect microclimate? EVERYONE! (Ailene*, Christy*, Lizzie, Yann, Isabelle, Ben, Aaron, Anne Marie, Jeff, Miriam)
 * daily/seasonal min and max across treatments
 * variability, covariance across treatments
+* compare accumlation of gdd and chilling days, by treatment & data type (soil vs air vs surface)
+* Put in context of phenology, through growing degree days (phenology as a case study)
+* 
 
-(5) Extreme years: Ben, Anne Maria, Aaron
+(5) Extreme years: Ben*, Anne Marie, Aaron
 * Synchronicity in climate and phenology in extreme years in observational studies
 * Focusing on gothic, harvard, konza, UWM
 * try to add in experimental data? 
