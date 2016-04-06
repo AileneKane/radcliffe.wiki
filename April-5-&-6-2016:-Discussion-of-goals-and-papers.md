@@ -41,10 +41,11 @@
 * Impacts of different methods on different physiologies (for different species) and how some things may impact chilling versus avoiding frost but not max temp
 * Know your system -- have data on what drives phenology over time and space (hopefully first) 
 
-# Why do experiments and observational findings disagree: THREE ideas
+# (Why do experiments and observational findings disagree: THREE ideas)
 * Comparing GDD and Chill Days (CD) between observations and experiments
 * Something broad enough that doesn't include the reason for the discrepancy
 
+## PAPERS WE WILL WRITE
 (1) Background climate: Yann*, Isabelle, Lizzie, Christy
 * Background temperature, including at least a discussion (or maybe analyses) of species ranges and why they matter
 * To do: Adding climate from species ranges and using gap filled experimental climate
