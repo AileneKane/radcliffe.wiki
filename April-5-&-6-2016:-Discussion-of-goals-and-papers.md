@@ -83,7 +83,7 @@ Other notes:
 * variability, covariance across treatments
 * compare accumlation of gdd and chilling days, by treatment & data type (soil vs air vs surface)
 * Put in context of phenology, through growing degree days (phenology as a case study)
-* 
+
 
 (5) Extreme years: Ben*, Anne Marie, Aaron
 * Synchronicity in climate and phenology in extreme years in observational studies
