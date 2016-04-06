@@ -1,0 +1,24 @@
+###Question: Do warming and soil moisture interact to affect phenology?
+To do (here at Radcliffe):
+
+* Compare soil moisture by temperature treatment- start with Christy's code- Miriam
+lmer(soil moisture~temptreatment + (1|site))
+
+* Look at effect of temperature treatment on GDDcrit with and without Precip added- Ailene
+lmer(GDDcrit~temptreament*preciptreatment + (1|site/spp))
+
+* Plot GDDcrit~soil moisture and temperature- Ailene
+
+To do (after we leave):
+* Get air or surface temperature for as many sites as possible (eventually we'd like to use GDDcrit based only on air or surface temperature)- Christy
+* Add canopy temperatures and estimates from BACE- Ailene
+* Gather local climate station data- contact authors to ask (Ailene will ask Sherry, Duke), Jeff will upload Jasper data from climate station, he may also have better data for soil moisture
+* Compile gap-filled climate data- Christy
+* In supplement, compare local climate station data withe BEST data to get a sense of if they are comparable- Ailene
+
+##Possible analyses to do:
+1) Plot time series of seasonal differences in soil moisture, soil temp, air temp .
+2) For sites with measurments at multiple soil depths, look at treatment effects at all depths of soil
+3) Standardize across sites to get a measure for canopy temperature for all sites
+Jeff will talk to Isabelle and Anne Maria about air temperature data for their sites (Montpelier and RMBL).
+4) Look at GDDcrit and CDcrit for phenological events
