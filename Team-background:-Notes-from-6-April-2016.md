@@ -28,10 +28,15 @@
 * total amount of precipitation: Oct-March (mm)
 
 (1) Christy gets daily PRISM data for ranges -- and all observational and experimental sites
+
 (2) Ben makes it into our variables above using PRISM and experimental climate data
+
 (3) Isabelle calculates the PCAs and distances (each year x site x treatment (or plot?) to climatic distance from southern climate and coreclimate)
-(4) (Lizzie) Plots of how much observational data have moved (alone), each experiment alone in climate space, all species colored by functional type or some way of examming trends among functional type and genus or family
+
+(4) (Lizzie) Plots of how much observational data have moved (alone), each experiment alone in climate space, all species colored by functional type or some way of examinming trends among functional type and genus or family
+
 (5) (Lizzie) GDD_critical per species per year (per treatment) ~ Climatic distance * obsORexp with SPECIES as random effect; maybe add SITE as random effect
+
 (6) Yann or Isabelle write the paper!
 
 
