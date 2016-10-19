@@ -25,3 +25,11 @@ Please jot down any ideas that you have- whether or not you like them (we're in 
 12. MEASURING        teMpErature And moiStUre fRom clImate chaNGe
 
 13. REARRANGE       tempeRaturE And moistuRe fRom climAte chaNGe Experiments
+
+14. CCEE or C2E2 (Climate Change Experiment Environment)
+
+15. ClimEnvY (CLIMate experiment ENVironmental quantitYs) 
+
+16. DACE/MACE (Data/Measurements from Climate Experiments)
+
+
