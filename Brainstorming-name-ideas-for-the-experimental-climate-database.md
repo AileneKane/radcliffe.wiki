@@ -12,3 +12,15 @@ Please jot down any ideas that you have- whether or not you like them (we're in 
 6. Experimental Climate (EC)
 
 7. ExClim
+
+8. CLEANuP Climate from Experimental  wArmiNg and Precipitation studies
+
+9. TRANSFER TempeRature ANd moiSture From ExpeRimental climate change studies
+
+10. MEASUREMENT teMpErature And moiStUre fRom ExperiMENTal
+
+11. ENFORCING        tEmperature aNd FrOm expeRimental ClImate chaNGe
+
+12. MEASURING        teMpErature And moiStUre fRom clImate chaNGe
+
+13. REARRANGE       tempeRaturE And moistuRe fRom climAte chaNGe Experiments
