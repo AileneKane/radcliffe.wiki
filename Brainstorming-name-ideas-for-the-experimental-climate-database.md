@@ -2,7 +2,7 @@ Please jot down any ideas that you have- whether or not you like them (we're in 
 
 1. CLimate from Experimental Warming & precipitation Studies (CLEWS)  
 
-2. Climate from Climate Change Experiments (C3E)  
+2. Climate from Climate Change Experiments (C3E - nice!)  
 
 3. Temperature And Moisture from Experimental Climate Change (TAMECC)
 
@@ -36,4 +36,5 @@ Please jot down any ideas that you have- whether or not you like them (we're in 
 
 18. WIERD (**W**arming _**i**n situ_: **E**ffects & **R**esponses **D**atabase)
 
+19. Database of Experimental Warming Environmental Data (DEWED, dude!) or Database of Experimental Warming Environments (DEWE)
 
