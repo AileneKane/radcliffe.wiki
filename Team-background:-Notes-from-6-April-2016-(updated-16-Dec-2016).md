@@ -31,7 +31,7 @@
 
 (2) Ben makes it into our variables above using GLDAS for all gridcells in all ranges -- and experimental climate data
 
-(3) Ailene calculates the climate in (a) the southern range (measured as the warmest quartile of cells in the range) and (b) the core climate (measured at the centroid or ...?)
+(3) Ailene calculates the climate in (a) the southern range (measured as the warmest quartile of cells in the range, using the 4 temp variables we have) and (b) the core climate (measured at the centroid (using the 4 temp variables we have) or ...?)
 
 (4) Isabelle calculates the PCAs and distances (each year x site x treatment (or plot?) to climatic distance from southern climate and coreclimate)
 
