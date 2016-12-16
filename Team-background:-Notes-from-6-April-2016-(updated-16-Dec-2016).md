@@ -27,17 +27,19 @@
 * total amount of precipitation: April-Sept (mm)
 * total amount of precipitation: Oct-March (mm)
 
-(1) Christy gets daily PRISM data for ranges -- and all observational and experimental sites
+(1) Christy gets daily GLDAS data for ranges -- and all observational and experimental sites
 
-(2) Ben makes it into our variables above using PRISM and experimental climate data
+(2) Ben makes it into our variables above using GLDAS for all gridcells in all ranges -- and experimental climate data
 
-(3) Isabelle calculates the PCAs and distances (each year x site x treatment (or plot?) to climatic distance from southern climate and coreclimate)
+(3) Ailene calculates the climate in (a) the southern range (measured as the warmest quartile of cells in the range) and (b) the core climate (measured at the centroid or ...?)
 
-(4) (Lizzie) Plots of how much observational data have moved (alone), each experiment alone in climate space, all species colored by functional type or some way of examinming trends among functional type and genus or family
+(4) Isabelle calculates the PCAs and distances (each year x site x treatment (or plot?) to climatic distance from southern climate and coreclimate)
 
-(5) (Lizzie) GDD_critical per species per year (per treatment) ~ Climatic distance * obsORexp with SPECIES as random effect; maybe add SITE as random effect
+(5) (Lizzie) Plots of how much observational data have moved (alone), each experiment alone in climate space, all species colored by functional type or some way of examinming trends among functional type and genus or family
 
-(6) Yann or Isabelle write the paper!
+(6) (Lizzie) GDD_critical per species per year (per treatment) ~ Climatic distance * obsORexp with SPECIES as random effect; maybe add SITE as random effect
+
+(7) Yann or Isabelle write the paper!
 
 
 ### Needs
