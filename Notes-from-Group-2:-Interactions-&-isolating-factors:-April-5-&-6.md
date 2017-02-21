@@ -15,7 +15,7 @@ To do (after we leave):
 * Gather local climate station data- contact authors to ask (Ailene will ask Sherry, Duke), Jeff will upload Jasper data from climate station, he may also have better data for soil moisture- DONE!!
 * Compile gap-filled climate data- Christy- DONE! MIGHT NEED TO BE REDONE NOW THAT EXPCLIM.CSV FILE HAS BEEN UPDATED/FIXED.
 * In supplement, compare local climate station data withe BEST data to get a sense of if they are comparable- Ailene
-* Analyze soil moisture differences across Treatments: Miriam
+* Analyze soil moisture differences across Treatments: Miriam - DONE, but should probably be updated now that explclim has changed
 * Analyze GDDcrit differences across treatments (including comparing same spp across sites): Ailene
 
 ##Possible analyses to do:
