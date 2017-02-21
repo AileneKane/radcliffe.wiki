@@ -22,5 +22,5 @@ To do (after we leave):
 * Plot time series of seasonal differences in soil moisture, soil temp, air temp .
 * For sites with measurements at multiple soil depths, look at treatment effects at all depths of soil
 * Standardize across sites to get a measure for canopy temperature for all sites
-Jeff will talk to Isabelle and Anne Maria about air temperature data for their sites (Montpelier and RMBL).
+Jeff will talk to Isabelle and Anne Marie about air temperature data for their sites (Montpelier and RMBL).
 * Look at GDDcrit and CDcrit for phenological events
