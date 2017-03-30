@@ -9,6 +9,8 @@
 * Core climate: Core of climate within distribution
 * Southern climate: Climate of warmest quantile
 
+* Important note from March 2017: Ben says "Because this particular analysis is supposed to focus on space (not time), I will provide long term (1949-2010) averages for all gridcells in the species range." Ailene and I discussed this makes sense -- but you could argue either way. This method seems better for long-lived species (like trees, which we're working on) and estimating across the range -- the warmest quantile will represent a large swath of space and sample over time; in contrast, each experiment is usually a year so is comparison more direct perhaps if we did it with each year, but then the warmest quantile might represent the very southern edge and tend to oversample recent years....
+
 ### From Duputíe et al. 2015, GCB, pg 3066 towards top:
 * mean temperature of the coldest month (C)
 * mean temperature of the warmest month (C)
