@@ -53,3 +53,12 @@
 * (EMW - done) Check what we lose by going to 1981 
 * (Christy) Get PRISM daily data (1981) for each observational and experimental site (as well as the ranges)
 * (EMW) Range of phenology per spp
+
+## Update from 29 June 2017
+Ben sent his current progress (netcdf files) which Lizzie uploaded. And Christy wrote:
+
+> Sorry, this fell of my radar.  We should be able to do something about the corrupted files because they show up fine on my local servers.  I read something the other day about a flag I can try to avoid corruption on iPlant.  If not, I’ll throw them in Google Drive and send a link.  I probably won’t get a chance to do that until tomorrow though. 
+
+> I think at one point we’d talked about me trying to pull the updated GLDAS (2.1) met so we could get more recent years.  This is going to require some time that I don’t have at the moment, but I can try to make it happen after ESA.  Hopefully it’s the kind of thing where once we work out the kinks with the file transfer, it’d be easy to re-run things with an updated met set.
+
+
